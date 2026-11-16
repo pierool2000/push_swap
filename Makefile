@@ -1,0 +1,40 @@
+NAME	=	push_swap
+
+LIBFT_DIR	=	libft
+
+LIBFT	=	$(LIBFT_DIR)/libft.a
+
+SRCS	=	push_swap.c
+
+OBJS	=	$(SRCS:.c=.o)
+
+CC	=	cc
+
+RM	=	rm -rf
+
+CFLAGS	=	-Wall -Wextra -Werror
+
+INCLUDE	=	-I . -I $(LIBFT_DIR)
+
+all: $(NAME)
+
+$(NAME): $(LIBFT) $(OBJS)
+	$(CC) $(CFLAGS) $(INCLUDE) $(OBJS) $(LIBFT) -o $(NAME)
+
+$(LIBFT):
+	$(MAKE) -C $(LIBFT_DIR)
+
+%.o: %.c
+	$(CC) $(CFLAGS) $(INCLUDE) -c $< -o $@
+
+clean:
+	$(MAKE) -C $(LIBFT_DIR) clean
+	$(RM) $(OBJS)
+
+fclean: clean
+	$(MAKE) -C $(LIBFT_DIR) fclean
+	$(RM) $(NAME)
+
+re: fclean all
+
+.PHONY: all clean fclean re
