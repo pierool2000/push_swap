@@ -6,28 +6,29 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 11:59:38 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/10 11:12:55 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/18 11:08:47 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../push_swap.h"
+#include "../libft/libft.h"
 
-t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
+t_psh_sp	*ft_lstmap(t_psh_sp *lst, int (*f)(int), void (*del)(int))
 {
-	t_list	*new_lst;
-	t_list	*new_node;
-	void	*content;
+	t_psh_sp	*new_lst;
+	t_psh_sp	*new_node;
+	int			nbr;
 
 	if (f == NULL)
 		return (NULL);
 	new_lst = NULL;
 	while (lst != NULL)
 	{
-		content = f(lst->content);
-		new_node = ft_lstnew(content);
+		nbr = f(lst->nbr);
+		new_node = ft_lstnew(nbr);
 		if (new_node == NULL)
 		{
-			del(content);
+			del(nbr);
 			ft_lstclear(&new_lst, del);
 			return (NULL);
 		}

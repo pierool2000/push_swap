@@ -1,32 +1,34 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_lstclear.c                                      :+:      :+:    :+:   */
+/*   ft_lstgetlast.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 10:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/10 11:11:15 by pclary           ###   ########lyon.fr   */
+/*   Created: 2026/11/18 10:41:55 by pclary            #+#    #+#             */
+/*   Updated: 2026/11/18 10:53:05 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../push_swap.h"
+#include "../libft/libft.h"
 
-void	ft_lstclear(t_list **lst, void (*del)(void*))
+t_psh_sp	*ft_lstgetlast(t_psh_sp **lst)
 {
-	t_list	*current;
-	t_list	*supr;
+	t_psh_sp	*current;
+	t_psh_sp	*prev;
 
-	if (lst == NULL)
-		return ;
+	if (lst == NULL || *lst == NULL)
+		return (NULL);
 	current = *lst;
-	while (current != NULL)
+	while (current->next != NULL)
 	{
-		supr = current;
+		prev = current;
 		current = current->next;
-		if (del != NULL)
-			del(supr->content);
-		free(supr);
 	}
-	*lst = NULL;
+	if (prev != NULL)
+		prev->next = NULL;
+	else
+		*lst = NULL;
+	return (current);
 }

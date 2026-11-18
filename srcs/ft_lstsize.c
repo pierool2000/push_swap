@@ -1,30 +1,29 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_lstadd_back.c                                   :+:      :+:    :+:   */
+/*   ft_lstsize.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/08 14:37:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/08 14:37:52 by pclary           ###   ########lyon.fr   */
+/*   Created: 2026/11/08 14:12:06 by pclary            #+#    #+#             */
+/*   Updated: 2026/11/08 14:12:06 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../push_swap.h"
+#include "../libft/libft.h"
 
-void	ft_lstadd_back(t_list **lst, t_list *new)
+unsigned int	ft_lstsize(t_psh_sp *lst)
 {
-	t_list	*current;
+	t_psh_sp				*current;
+	unsigned int		len;
 
-	if (lst == NULL || new == NULL)
-		return ;
-	if (*lst == NULL)
+	current = lst;
+	len = 0;
+	while (current != NULL)
 	{
-		*lst = new;
-		return ;
-	}
-	current = *lst;
-	while (current->next != NULL)
+		len++;
 		current = current->next;
-	current->next = new;
+	}
+	return (len);
 }

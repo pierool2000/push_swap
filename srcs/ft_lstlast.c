@@ -1,25 +1,26 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_lstnew.c                                        :+:      :+:    :+:   */
+/*   ft_lstlast.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/08 13:09:35 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/08 13:09:35 by pclary           ###   ########lyon.fr   */
+/*   Created: 2026/11/08 14:29:16 by pclary            #+#    #+#             */
+/*   Updated: 2026/11/08 14:29:16 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../push_swap.h"
+#include "../libft/libft.h"
 
-t_list	*ft_lstnew(void *content)
+t_psh_sp	*ft_lstlast(t_psh_sp *lst)
 {
-	t_list	*new;
+	t_psh_sp	*current;
 
-	new = malloc(sizeof(t_list));
-	if (new == NULL)
+	if (lst == NULL)
 		return (NULL);
-	new->content = content;
-	new->next = NULL;
-	return (new);
+	current = lst;
+	while (current->next != NULL)
+		current = current->next;
+	return (current);
 }

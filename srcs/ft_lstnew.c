@@ -1,21 +1,26 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_lstadd_front.c                                  :+:      :+:    :+:   */
+/*   ft_lstnew.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/08 13:19:33 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/08 13:19:33 by pclary           ###   ########lyon.fr   */
+/*   Created: 2026/11/08 13:09:35 by pclary            #+#    #+#             */
+/*   Updated: 2026/11/08 13:09:35 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../push_swap.h"
+#include "../libft/libft.h"
 
-void	ft_lstadd_front(t_list **lst, t_list *new)
+t_psh_sp	*ft_lstnew(int nbr)
 {
-	if (lst == NULL || new == NULL)
-		return ;
-	new->next = *lst;
-	*lst = new;
+	t_psh_sp	*new;
+
+	new = malloc(sizeof(t_psh_sp));
+	if (new == NULL)
+		return (NULL);
+	new->nbr = nbr;
+	new->next = NULL;
+	return (new);
 }

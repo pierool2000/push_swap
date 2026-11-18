@@ -1,21 +1,28 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_lstdelon.c                                      :+:      :+:    :+:   */
+/*   ft_lstgetfront.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 10:12:49 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/09 10:35:21 by pclary           ###   ########lyon.fr   */
+/*   Created: 2026/11/18 10:51:38 by pclary            #+#    #+#             */
+/*   Updated: 2026/11/18 10:58:29 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../push_swap.h"
+#include "../libft/libft.h"
 
-void	ft_lstdelone(t_list *lst, void (*del)(void*))
+t_psh_sp	*ft_lstgetfront(t_psh_sp **lst)
 {
-	if (lst == NULL || del == NULL)
-		return ;
-	del(lst->content);
-	free(lst);
+	t_psh_sp	*current;
+	t_psh_sp	*next;
+	
+	if (lst == NULL || *lst == NULL)
+		return (NULL);
+	current = *lst;
+	next = current->next;
+	*lst = next;
+	current->next = NULL;
+	return (current);
 }
