@@ -22,6 +22,24 @@ typedef struct s_psh_sp
 	struct s_psh_sp	*next;
 }	t_psh_sp;
 
+typedef struct s_op
+{
+	char	*op;
+	int		nbr;
+}	t_op;
+
+typedef struct s_stock
+{
+	t_psh_sp	*pile_a;
+	t_psh_sp	*pile_b;
+	t_op		*ops;
+	int			len;
+	char		*type;
+	float		dis;
+	int			print;
+}	t_stock;
+
+
 void			ft_lstadd_back(t_psh_sp **lst, t_psh_sp *new);
 void			ft_lstadd_front(t_psh_sp **lst, t_psh_sp *new);
 void			ft_lstclear(t_psh_sp **lst, void (*del)(int));
