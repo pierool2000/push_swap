@@ -6,17 +6,17 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 11:59:38 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/18 11:08:47 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/18 14:05:33 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 #include "../libft/libft.h"
 
-t_psh_sp	*ft_lstmap(t_psh_sp *lst, int (*f)(int), void (*del)(int))
+t_stack	*ft_lstmap(t_stack *lst, int (*f)(int), void (*del)(int))
 {
-	t_psh_sp	*new_lst;
-	t_psh_sp	*new_node;
+	t_stack	*new_lst;
+	t_stack	*new_node;
 	int			nbr;
 
 	if (f == NULL)

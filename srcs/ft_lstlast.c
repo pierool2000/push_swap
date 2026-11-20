@@ -13,9 +13,9 @@
 #include "../push_swap.h"
 #include "../libft/libft.h"
 
-t_psh_sp	*ft_lstlast(t_psh_sp *lst)
+t_stack	*ft_lstlast(t_stack *lst)
 {
-	t_psh_sp	*current;
+	t_stack	*current;
 
 	if (lst == NULL)
 		return (NULL);

@@ -13,7 +13,7 @@
 #include "../push_swap.h"
 #include "../libft/libft.h"
 
-void	ft_lstadd_front(t_psh_sp **lst, t_psh_sp *new)
+void	ft_lstadd_front(t_stack **lst, t_stack *new)
 {
 	if (lst == NULL || new == NULL)
 		return ;

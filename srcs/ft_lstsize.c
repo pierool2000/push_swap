@@ -13,9 +13,9 @@
 #include "../push_swap.h"
 #include "../libft/libft.h"
 
-unsigned int	ft_lstsize(t_psh_sp *lst)
+unsigned int	ft_lstsize(t_stack *lst)
 {
-	t_psh_sp				*current;
+	t_stack				*current;
 	unsigned int		len;
 
 	current = lst;

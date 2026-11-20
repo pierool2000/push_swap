@@ -16,11 +16,14 @@
 # include <unistd.h>
 # include <stdlib.h>
 
-typedef struct s_psh_sp
+# include <stdio.h>
+
+typedef struct s_stack
 {
-	int			nbr;
-	struct s_psh_sp	*next;
-}	t_psh_sp;
+	int				nbr;
+	int				index;
+	struct s_stack	*next;
+}	t_stack;
 
 typedef struct s_op
 {
@@ -30,27 +33,57 @@ typedef struct s_op
 
 typedef struct s_stock
 {
-	t_psh_sp	*pile_a;
-	t_psh_sp	*pile_b;
-	t_op		*ops;
-	int			len;
-	char		*type;
-	float		dis;
-	int			print;
+	t_stack				*sta_a;
+	t_stack				*sta_b;
+	t_op				*ops;
+	unsigned int		size_max;
+	int					max;
+	char				*type;
+	float				dis;
+	int					print;
 }	t_stock;
 
+// lst_fonc
+void			ft_lstadd_back(t_stack **lst, t_stack *new);
+void			ft_lstadd_front(t_stack **lst, t_stack *new);
+void			ft_lstclear(t_stack **lst, void (*del)(int));
+void			ft_lstdelone(t_stack *lst, void (*del)(int));
+t_stack			*ft_lstgetfront(t_stack **lst);
+t_stack			*ft_lstgetlast(t_stack **lst);
+t_stack			*ft_lstgetone(t_stack **lst, int nbr);
+void			ft_lstiter(t_stack *lst, int (*f)(int));
+t_stack			*ft_lstlast(t_stack *lst);
+t_stack			*ft_lstmap(t_stack *lst, int (*f)(int), void (*del)(int));
+t_stack			*ft_lstnew(int nbr);
+unsigned int	ft_lstsize(t_stack *lst);
 
-void			ft_lstadd_back(t_psh_sp **lst, t_psh_sp *new);
-void			ft_lstadd_front(t_psh_sp **lst, t_psh_sp *new);
-void			ft_lstclear(t_psh_sp **lst, void (*del)(int));
-void			ft_lstdelone(t_psh_sp *lst, void (*del)(int));
-t_psh_sp		*ft_lstgetfront(t_psh_sp **lst);
-t_psh_sp		*ft_lstgetlast(t_psh_sp **lst);
-t_psh_sp		*ft_lstgetone(t_psh_sp **lst, int nbr);
-void			ft_lstiter(t_psh_sp *lst, int (*f)(int));
-t_psh_sp		*ft_lstlast(t_psh_sp *lst);
-t_psh_sp		*ft_lstmap(t_psh_sp *lst, int (*f)(int), void (*del)(int));
-t_psh_sp		*ft_lstnew(int nbr);
-unsigned int	ft_lstsize(t_psh_sp *lst);
+void			initstructops(t_stock *st);
+
+//ops_func
+void			swap_op(t_stack **stack);
+void			push_op(t_stack **dest, t_stack **src);
+void			rotate_op(t_stack **stack);
+void			reverse_rotate_op(t_stack **stack);
+//-- stack_a
+void			swap_a(t_stock *st);
+void			push_a(t_stock *st);
+void			rotate_a(t_stock *st);
+void			reverse_rotate_a(t_stock *st);
+//-- stack_b
+void			swap_b(t_stock *st);
+void			push_b(t_stock *st);
+void			rotate_b(t_stock *st);
+void			reverse_rotate_b(t_stock *st);
+//-- stack_mix
+void			swap_mix(t_stock *st);
+void			rotate_mix(t_stock *st);
+void			reverse_rotate_mix(t_stock *st);
+
+//sort
+void			bubblesort(t_stock *st);
+void			selectsort(t_stock *st);
+void			insertionsort(t_stock *st);
+
+int	test(void);// a suprime
 
 #endif

@@ -6,17 +6,17 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 10:41:55 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/18 10:53:05 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/19 18:59:09 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 #include "../libft/libft.h"
 
-t_psh_sp	*ft_lstgetlast(t_psh_sp **lst)
+t_stack	*ft_lstgetlast(t_stack **lst)
 {
-	t_psh_sp	*current;
-	t_psh_sp	*prev;
+	t_stack	*current;
+	t_stack	*prev;
 
 	if (lst == NULL || *lst == NULL)
 		return (NULL);
@@ -31,4 +31,5 @@ t_psh_sp	*ft_lstgetlast(t_psh_sp **lst)
 	else
 		*lst = NULL;
 	return (current);
+	
 }

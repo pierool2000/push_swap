@@ -6,17 +6,17 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 10:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/18 11:06:11 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/18 14:04:46 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 #include "../libft/libft.h"
 
-void	ft_lstclear(t_psh_sp **lst, void (*del)(int))
+void	ft_lstclear(t_stack **lst, void (*del)(int))
 {
-	t_psh_sp	*current;
-	t_psh_sp	*supr;
+	t_stack	*current;
+	t_stack	*supr;
 
 	if (lst == NULL)
 		return ;

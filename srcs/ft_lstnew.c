@@ -13,11 +13,11 @@
 #include "../push_swap.h"
 #include "../libft/libft.h"
 
-t_psh_sp	*ft_lstnew(int nbr)
+t_stack	*ft_lstnew(int nbr)
 {
-	t_psh_sp	*new;
+	t_stack	*new;
 
-	new = malloc(sizeof(t_psh_sp));
+	new = malloc(sizeof(t_stack));
 	if (new == NULL)
 		return (NULL);
 	new->nbr = nbr;

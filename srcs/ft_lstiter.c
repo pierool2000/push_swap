@@ -6,14 +6,14 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 11:32:19 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/18 11:09:26 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/18 14:05:21 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 #include "../libft/libft.h"
 
-void	ft_lstiter(t_psh_sp *lst, int (*f)(int))
+void	ft_lstiter(t_stack *lst, int (*f)(int))
 {
 	if (f == NULL)
 		return ;
