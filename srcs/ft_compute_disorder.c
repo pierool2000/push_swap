@@ -6,16 +6,18 @@
 /*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 13:03:30 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/18 13:12:25 by fpochon          ###   ########lyon.fr   */
+/*   Updated: 2026/11/20 09:23:59 by fpochon          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "../push_swap.h"
 
 float	ft_compute_disorder(t_stock *a)
 {
 	int			mistakes;
 	int			total_pairs;
-	t_push_sp	*i;
-	t_push_sp	*j;
+	t_psh_sp	*i;
+	t_psh_sp	*j;
 
 	mistakes = 0;
 	total_pairs = 0;
