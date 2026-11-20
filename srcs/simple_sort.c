@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 16:45:55 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/19 18:50:48 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/20 15:39:26 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,6 +39,18 @@ int	is_rsort(t_stack *sta)
 	return (1);
 }
 
+static int	is_done(t_stock *st)
+{
+	if (st->sta_b == NULL)
+		return (st->sta_a == NULL || is_sort(st->sta_a));
+	if (is_rsort(st->sta_b) != 1)
+		return (0);
+	if (st->sta_a == NULL)
+		return (1);
+	return (is_sort(st->sta_a) && st->sta_b->nbr < st->sta_a->nbr);
+}
+
+//bubblesort
 void	bubblesort(t_stock *st)
 {
 	t_stack	*current;
@@ -131,23 +143,12 @@ int	find_max(t_stack *sta, int x)
 	return (temp->index);
 }
 
-static int	is_done(t_stock *st)
-{
-	if (st->sta_b == NULL)
-		return (st->sta_a == NULL || is_sort(st->sta_a));
-	if (is_rsort(st->sta_b) != 1)
-		return (0);
-	if (st->sta_a == NULL)
-		return (1);
-	return (is_sort(st->sta_a) && st->sta_b->nbr < st->sta_a->nbr);
-}
-
 void	insertionsort(t_stock *st)
 {
 	int	pos;
 	int	size;
 
-	while (!is_done(st)) 
+	while (!is_done(st))
 	{
 		size = ft_lstsize(st->sta_b);
 		if (st->sta_a != NULL)
@@ -160,6 +161,31 @@ void	insertionsort(t_stock *st)
 		else
 			while (pos++ < size)
 				reverse_rotate_b(st);
+		if (st->sta_a != NULL)
+			push_b(st);
+	}
+	while (st->sta_b != NULL)
+		push_a(st);
+}
+
+//turk
+void	process(t_stock *st)
+{
+	int pos_a;
+	int	pos_b;
+	int	size_a;
+	int	size_b;
+	
+	size_a = ft_lstsize(st->sta_a);
+	size_b = ft_lstsize(st->sta_b);
+	pos_a = findminvalue(st->sta_a);
+	pos_b = find_max
+}
+
+void	turksort(t_stock *st)
+{
+	while (!is_done(st))
+	{
 		if (st->sta_a != NULL)
 			push_b(st);
 	}
