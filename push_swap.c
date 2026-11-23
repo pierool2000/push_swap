@@ -6,7 +6,7 @@
 /*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 18:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/20 09:53:38 by fpochon          ###   ########lyon.fr   */
+/*   Updated: 2026/11/23 09:16:44 by fpochon          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,7 @@ int	main(int ac, char **av)
 	if (av[1] >= '0' && av[1] <= '9')
 		// Appeler la fonction pour tous les parametres (int)
 		// Verifier qu'il n'y aie que des int sinon "Error\n"
+		// Si tout est bon, appliquer l'algorithme adaptatif
 	else
 	{
 		if (av[1] == "--simple")
