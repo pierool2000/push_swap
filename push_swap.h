@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 17:30:43 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/24 11:39:31 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 13:42:15 by fpochon          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,8 +16,8 @@
 # include <unistd.h>
 # include <stdlib.h>
 # include <limits.h>
-# include "libft/libft.h"
 # include <stdio.h>
+# include "libft/libft.h"
 
 typedef struct s_stack
 {
@@ -45,7 +45,7 @@ typedef struct s_stock
 	int				print;
 }	t_stock;
 
-// lst_fonc
+/* lst_fonc */
 void			ft_lstadd_back(t_stack **lst, t_stack *new);
 void			ft_lstadd_front(t_stack **lst, t_stack *new);
 void			ft_lstclear(t_stack **lst, void (*del)(int));
@@ -59,54 +59,59 @@ t_stack			*ft_lstmap(t_stack *lst, int (*f)(int), void (*del)(int));
 t_stack			*ft_lstnew(int nbr);
 unsigned int	ft_lstsize(t_stack *lst);
 
-// init, parsing & bench
-void			initstructops(t_stock *st);
-int				parse_numbers(int ac, char **av, int start, t_stock *st);
+/* init, parsing & error */
+int				add_number(t_stock *st, int nbr);
+void			display_error(char *str);
 void			free_all(t_stock *st);
-float			compute_disorder(t_stack *a);
-void			run_adaptive(t_stock *st);
-void			print_bench(t_stock *st);
+void			free_split(char **tab);
+int				initstructops(t_stock *st);
+void			fill_op_names(t_op *ops);
+int				is_arg(char *arg, t_stock *st);
+int				parse_atol(char *str, long *out);
+int				parse_numbers(int ac, char **av, int start, t_stock *st);
 
-// ops_func
+/* bench & adaptive */
+float			compute_disorder(t_stack *a);
+void			print_bench(t_stock *st);
+void			print_disorder_fd(float dis, int fd);
+void			print_ops_line(t_stock *st, int start, int end, int fd);
+void			run_adaptive(t_stock *st);
+
+/* ops_func */
 void			swap_op(t_stack **stack);
 void			push_op(t_stack **dest, t_stack **src);
 void			rotate_op(t_stack **stack);
 void			reverse_rotate_op(t_stack **stack);
 
-// -- stack_a
 void			swap_a(t_stock *st);
 void			push_a(t_stock *st);
 void			rotate_a(t_stock *st);
 void			reverse_rotate_a(t_stock *st);
 
-// -- stack_b
 void			swap_b(t_stock *st);
 void			push_b(t_stock *st);
 void			rotate_b(t_stock *st);
 void			reverse_rotate_b(t_stock *st);
 
-// -- stack_mix
 void			swap_mix(t_stock *st);
 void			rotate_mix(t_stock *st);
 void			reverse_rotate_mix(t_stock *st);
 
-//simple sort insertsion
+/* sort */
+void			run_sort(t_stock *st);
 void			insertionsort(t_stock *st);
-
-//medium sort chunk
 void			chunksort(t_stock *st);
-//medium sort tools
 int				chunk_size(int n);
 int				in_chunk(int rank, int c, int size);
 void			initchunk(t_stack **sta);
 
-//tools_sort
+/* tools_sort */
 int				is_sort(t_stack *sta);
 int				is_rsort(t_stack *sta);
 int				is_done(t_stock *st);
 int				find_nbr_pos(t_stack *sta, int x);
 int				find_max(t_stack *sta);
 
-int	test(void);// a suprime
+int				test(void);
 
 #endif

@@ -25,6 +25,9 @@ SRCS	=	push_swap.c						\
 			sortfile/simple_sort.c			\
 			sortfile/tools_sort.c			\
 			sortfile/medium_sort.c			\
+			parsingfile/ft_bench.c			\
+			parsingfile/ft_utils.c			\
+			parsingfile/parsing.c			\
 			test_sort.c
 
 OBJS	=	$(SRCS:.c=.o)
