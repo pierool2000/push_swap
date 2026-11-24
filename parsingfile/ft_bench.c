@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bench.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:36:04 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/23 11:28:46 by fpochon          ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 13:14:31 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,7 @@ void	run_adaptive(t_stock *st)
 	{
 		st->strategy_label = "Adaptive / O(n^2)";
 		if (st->dis > 0.0f)
-			selectsort(st);
+			insertionsort(st);
 	}
 	else if (st->dis < 0.5f)
 	{

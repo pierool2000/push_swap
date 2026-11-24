@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 18:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/24 13:09:54 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 13:12:30 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,7 +77,7 @@ void	run_sort(t_stock *st)
 	{
 		st->strategy_label = "Simple / O(n^2)";
 		if (st->dis > 0.0f)
-			selectsort(st);
+			insertionsort(st);
 	}
 	else if (ft_strncmp(st->type, "medium", 7) == 0)
 		st->strategy_label = "Medium / O(n√n)";
