@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:54:46 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/24 11:39:16 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 13:35:23 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -95,6 +95,6 @@ int	find_nbr_pos(t_stack *sta, int x)
 		current = current->next;
 	}
 	if (pos_max == -1)
-		return (pos_max);
+		return (find_max(sta));
 	return (pos_max);
 }
