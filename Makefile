@@ -25,6 +25,7 @@ SRCS	=	push_swap.c						\
 			sortfile/sort_tools.c			\
 			sortfile/medium_sort.c			\
 			sortfile/medium_sort_tools.c	\
+			sortfile/complex_sort.c			\
 			parsingfile/ft_bench.c			\
 			parsingfile/ft_utils.c			\
 			parsingfile/parsing.c			\

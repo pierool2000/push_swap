@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 17:30:43 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/24 14:49:04 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 23:56:47 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -107,6 +107,8 @@ void			chunksort(t_stock *st);
 int				chunk_size(int n);
 int				in_chunk(int rank, int c, int size);
 void			initchunk(t_stack **sta);
+/* complex sort radix */
+void			radixsort(t_stock *st);
 
 /* tools_sort */
 int				is_sort(t_stack *sta);
