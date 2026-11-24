@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 17:30:43 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/23 11:27:14 by fpochon          ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 11:39:31 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@
 # include <stdlib.h>
 # include <limits.h>
 # include "libft/libft.h"
+# include <stdio.h>
 
 typedef struct s_stack
 {
@@ -59,7 +60,7 @@ t_stack			*ft_lstnew(int nbr);
 unsigned int	ft_lstsize(t_stack *lst);
 
 // init, parsing & bench
-int				initstructops(t_stock *st);
+void			initstructops(t_stock *st);
 int				parse_numbers(int ac, char **av, int start, t_stock *st);
 void			free_all(t_stock *st);
 float			compute_disorder(t_stack *a);
@@ -89,9 +90,23 @@ void			swap_mix(t_stock *st);
 void			rotate_mix(t_stock *st);
 void			reverse_rotate_mix(t_stock *st);
 
-// sort
-void			bubblesort(t_stock *st);
-void			selectsort(t_stock *st);
+//simple sort insertsion
 void			insertionsort(t_stock *st);
+
+//medium sort chunk
+void			chunksort(t_stock *st);
+//medium sort tools
+int				chunk_size(int n);
+int				in_chunk(int rank, int c, int size);
+void			initchunk(t_stack **sta);
+
+//tools_sort
+int				is_sort(t_stack *sta);
+int				is_rsort(t_stack *sta);
+int				is_done(t_stock *st);
+int				find_nbr_pos(t_stack *sta, int x);
+int				find_max(t_stack *sta);
+
+int	test(void);// a suprime
 
 #endif

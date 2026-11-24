@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 18:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/23 11:30:42 by fpochon          ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 13:09:54 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -114,3 +114,9 @@ int	main(int ac, char **av)
 	free_all(&st);
 	return (0);
 }
+
+//int main(void)
+//{
+//	test();
+//	return (0);
+//}

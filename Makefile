@@ -4,25 +4,28 @@ LIBFT_DIR	=	libft
 
 LIBFT	=	$(LIBFT_DIR)/libft.a
 
-SRCS	=	push_swap.c					\
-			srcs/ft_lstadd_back.c		\
-			srcs/ft_lstadd_front.c		\
-			srcs/ft_lstclear.c			\
-			srcs/ft_lstdelone.c			\
-			srcs/ft_lstgetfront.c		\
-			srcs/ft_lstgetlast.c		\
-			srcs/ft_lstgetone.c			\
-			srcs/ft_lstiter.c			\
-			srcs/ft_lstlast.c			\
-			srcs/ft_lstmap.c			\
-			srcs/ft_lstnew.c			\
-			srcs/ft_lstsize.c			\
-			srcs/op_stack_a.c			\
-			srcs/op_stack_b.c			\
-			srcs/op_stack_mix.c			\
-			srcs/op_stack_pros.c		\
-			srcs/initstruct.c			\
-			srcs/simple_sort.c			\
+SRCS	=	push_swap.c						\
+			lstfile/ft_lstadd_back.c		\
+			lstfile/ft_lstadd_front.c		\
+			lstfile/ft_lstclear.c			\
+			lstfile/ft_lstdelone.c			\
+			lstfile/ft_lstgetfront.c		\
+			lstfile/ft_lstgetlast.c			\
+			lstfile/ft_lstgetone.c			\
+			lstfile/ft_lstiter.c			\
+			lstfile/ft_lstlast.c			\
+			lstfile/ft_lstmap.c				\
+			lstfile/ft_lstnew.c				\
+			lstfile/ft_lstsize.c			\
+			sortfile/op_stack_a.c			\
+			sortfile/op_stack_b.c			\
+			sortfile/op_stack_mix.c			\
+			sortfile/op_stack_pros.c		\
+			sortfile/initstruct.c			\
+			sortfile/simple_sort.c			\
+			sortfile/tools_sort.c			\
+			sortfile/medium_sort.c			\
+			test_sort.c
 
 OBJS	=	$(SRCS:.c=.o)
 
