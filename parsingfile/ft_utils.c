@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_utils.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 09:35:16 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/23 10:51:42 by fpochon          ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 13:57:58 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ void	display_error(char *str)
 	i = 0;
 	while (str[i])
 	{
-		write(STDERR_FILENO, str[i], 1);
+		write(STDERR_FILENO, &str[i], 1);
 		i++;
 	}
 }

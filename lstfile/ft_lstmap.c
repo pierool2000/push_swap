@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 11:59:38 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/18 14:05:33 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 14:09:42 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ t_stack	*ft_lstmap(t_stack *lst, int (*f)(int), void (*del)(int))
 {
 	t_stack	*new_lst;
 	t_stack	*new_node;
-	int			nbr;
+	int		nbr;
 
 	if (f == NULL)
 		return (NULL);

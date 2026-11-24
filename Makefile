@@ -21,10 +21,10 @@ SRCS	=	push_swap.c						\
 			sortfile/op_stack_b.c			\
 			sortfile/op_stack_mix.c			\
 			sortfile/op_stack_pros.c		\
-			sortfile/initstruct.c			\
 			sortfile/simple_sort.c			\
 			sortfile/sort_tools.c			\
 			sortfile/medium_sort.c			\
+			sortfile/medium_sort_tools.c	\
 			parsingfile/ft_bench.c			\
 			parsingfile/ft_utils.c			\
 			parsingfile/parsing.c			\

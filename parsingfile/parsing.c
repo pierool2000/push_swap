@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parsing.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:52:13 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/23 11:29:00 by fpochon          ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 14:14:05 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -73,7 +73,6 @@ int	parse_atol(char *str, long *out)
 	*out = res * sign;
 	return (1);
 }
-
 
 int	add_number(t_stock *st, int nbr)
 {

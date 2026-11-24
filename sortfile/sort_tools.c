@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:54:46 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/24 13:35:23 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 14:13:54 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,7 +53,7 @@ int	is_done(t_stock *st)
 int	find_max(t_stack *sta)
 {
 	int		pos;
-	int 	max;
+	int		max;
 	int		pos_max;
 
 	if (sta == NULL)
@@ -78,7 +78,7 @@ int	find_nbr_pos(t_stack *sta, int x)
 {
 	t_stack	*current;
 	int		pos;
-	int 	max;
+	int		max;
 	int		pos_max;
 
 	current = sta;

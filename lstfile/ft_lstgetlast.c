@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 10:41:55 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/19 18:59:09 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 14:09:26 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,5 +31,4 @@ t_stack	*ft_lstgetlast(t_stack **lst)
 	else
 		*lst = NULL;
 	return (current);
-	
 }

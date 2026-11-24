@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 10:51:38 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/18 14:04:59 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 14:09:19 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ t_stack	*ft_lstgetfront(t_stack **lst)
 {
 	t_stack	*current;
 	t_stack	*next;
-	
+
 	if (lst == NULL || *lst == NULL)
 		return (NULL);
 	current = *lst;

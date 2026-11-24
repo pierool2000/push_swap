@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 16:45:55 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/24 11:42:16 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 14:11:05 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,9 +26,9 @@ void	insertionsort(t_stock *st)
 		else
 			pos = find_nbr_pos(st->sta_b, -2147483647 - 1);
 		if (pos <= size / 2)
-			while(pos-- > 0)
+			while (pos-- > 0)
 				rotate_b(st);
-		else 	
+		else
 			while (pos++ < size)
 				reverse_rotate_b(st);
 		if (st->sta_a != NULL)
@@ -37,4 +37,3 @@ void	insertionsort(t_stock *st)
 	while (st->sta_b != NULL)
 		push_a(st);
 }
-

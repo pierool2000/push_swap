@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 16:07:27 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/18 18:02:10 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 14:13:05 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 
 void	swap_op(t_stack **stack)
 {
-	t_stack *first;
+	t_stack	*first;
 	t_stack	*second;
 
 	if (stack == NULL || (*stack)->next == NULL)

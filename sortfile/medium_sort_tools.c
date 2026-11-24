@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 11:11:48 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/24 11:15:06 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/24 14:13:23 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,7 +42,6 @@ void	initchunk(t_stack **sta)
 {
 	t_stack	*current;
 	t_stack	*cmp;
-	
 
 	current = *sta;
 	while (current != NULL)
