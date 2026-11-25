@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 18:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/25 10:52:33 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/25 11:08:28 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -92,28 +92,27 @@ void	run_sort(t_stock *st)
 	}
 	else
 	{
-		printf("here\n");
 		run_adaptive(st);
 	}
 }
 
 ///temp
-void	print_lst(t_stack *lst)
-{
-	if (lst == NULL)
-	{
-		ft_printf("(vide)\n");
-		return ;
-	}
-	while (lst != NULL)
-	{
-		ft_printf("%d[%d]", lst->nbr, lst->index);
-		if (lst->next != NULL)
-			ft_printf(" -> ");
-		lst = lst->next;
-	}
-	ft_printf("\n");
-}
+//void	print_lst(t_stack *lst)
+//{
+//	if (lst == NULL)
+//	{
+//		ft_printf("(vide)\n");
+//		return ;
+//	}
+//	while (lst != NULL)
+//	{
+//		ft_printf("%d[%d]", lst->nbr, lst->index);
+//		if (lst->next != NULL)
+//			ft_printf(" -> ");
+//		lst = lst->next;
+//	}
+//	ft_printf("\n");
+//}
 //temp
 
 int	main(int ac, char **av)
@@ -138,7 +137,7 @@ int	main(int ac, char **av)
 		return (free(st.ops), 0);
 	if (!parse_numbers(ac, av, i, &st))
 		return (free_all(&st), display_error("Error\n"), 1);
-	print_lst(st.sta_a);
+	//print_lst(st.sta_a);
 	run_sort(&st);
 	print_bench(&st);
 	free_all(&st);
