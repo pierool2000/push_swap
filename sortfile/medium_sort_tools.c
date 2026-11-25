@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 11:11:48 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/24 14:13:23 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/25 10:44:39 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,24 +36,4 @@ int	chunk_size(int n)
 int	in_chunk(int rank, int c, int size)
 {
 	return (rank / size == c);
-}
-
-void	initchunk(t_stack **sta)
-{
-	t_stack	*current;
-	t_stack	*cmp;
-
-	current = *sta;
-	while (current != NULL)
-	{
-		current->index = 0;
-		cmp = *sta;
-		while (cmp != NULL)
-		{
-			if (current->nbr > cmp->nbr)
-				current->index++;
-			cmp = cmp->next;
-		}
-		current = current->next;
-	}
 }

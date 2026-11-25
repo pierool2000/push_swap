@@ -23,13 +23,13 @@ SRCS	=	push_swap.c						\
 			sortfile/op_stack_pros.c		\
 			sortfile/simple_sort.c			\
 			sortfile/sort_tools.c			\
+			sortfile/sort_init.c			\
 			sortfile/medium_sort.c			\
 			sortfile/medium_sort_tools.c	\
 			sortfile/complex_sort.c			\
 			parsingfile/ft_bench.c			\
 			parsingfile/ft_utils.c			\
 			parsingfile/parsing.c			\
-			test_sort.c
 
 OBJS	=	$(SRCS:.c=.o)
 

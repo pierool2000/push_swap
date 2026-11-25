@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:36:04 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/24 13:14:31 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/25 10:54:50 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,6 +42,7 @@ float	compute_disorder(t_stack *a)
 
 void	run_adaptive(t_stock *st)
 {
+	printf("%f dis\n", st->dis);
 	if (st->dis < 0.2f)
 	{
 		st->strategy_label = "Adaptive / O(n^2)";
@@ -51,10 +52,12 @@ void	run_adaptive(t_stock *st)
 	else if (st->dis < 0.5f)
 	{
 		st->strategy_label = "Adaptive / O(n√n)";
+		chunksort(st);
 	}
 	else
 	{
 		st->strategy_label = "Adaptive / O(n log n)";
+		radixsort(st);
 	}
 }
 
