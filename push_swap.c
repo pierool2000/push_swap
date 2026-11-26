@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 18:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/25 13:09:38 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/26 20:47:45 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,7 +51,7 @@ int	is_arg(char *arg, t_stock *st)
 {
 	if (ft_strncmp(arg, "--bench", 8) == 0 && st->print == 1)
 	{
-		st->print = 0;
+		st->print = 1;
 		return (1);
 	}
 	if (st->type != NULL)
@@ -88,7 +88,7 @@ void	run_sort(t_stock *st)
 	{
 		st->strategy_label = "Complex / O(n log n)";
 		if (st->dis > 0.0f)
-			radixsort(st);
+			turksort(st);
 	}
 	else
 	{

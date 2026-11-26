@@ -3,79 +3,92 @@
 /*                                                        :::      ::::::::   */
 /*   complex_sort.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 17:30:30 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/25 16:40:04 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/26 20:18:47 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 #include "../libft/libft.h"
 
-int	count_bits(t_stack *sta)
+static t_move	find_cheapest(t_stock *st)
 {
-	int	bits;
-	int	max;
+	t_stack	*cur;
+	t_move	best;
+	t_move	m;
+	int		pos;
+	int		size[2];
 
-	if (sta == NULL)
-		return (0);
-	max = sta->index;
-	while (sta != NULL)
+	size[0] = ft_lstsize(st->sta_a);
+	size[1] = ft_lstsize(st->sta_b);
+	best.cost = 2147483647;
+	cur = st->sta_a;
+	pos = 0;
+	while (cur != NULL)
 	{
-		if (max < sta->index)
-			max = sta->index;
-		sta = sta->next;
+		m = best_move(pos, size[0], find_nbr_pos(st->sta_b, cur->nbr), size[1]);
+		if (m.cost < best.cost)
+			best = m;
+		pos++;
+		cur = cur->next;
 	}
-	bits = 0;
-	while ((max >> bits) != 0)
-		bits++;
-	return (bits);
+	return (best);
 }
 
-void	radix_pass(t_stock *st, int bit, int size)
+static void	doublemove(t_stock *st, t_move *m)
 {
-	int	i;
-
-	i = 0;
-	while (i++ < size)
+	while (m->a > 0 && m->b > 0)
 	{
-		if ((st->sta_a->index >> bit) & 1)
-			rotate_a(st);
-		else
-			push_b(st);
+		rotate_mix(st);
+		m->a--;
+		m->b--;
 	}
-	while (st->sta_b)
-		push_a(st);
+	while (m->a < 0 && m->b < 0)
+	{
+		reverse_rotate_mix(st);
+		m->a++;
+		m->b++;
+	}
 }
 
-void	radixsort(t_stock *st)
+static void	max_to_top_b(t_stock *st)
 {
-	int	bitmax;
-	int	bit;
+	int	pos;
 	int	size;
 
-	size = ft_lstsize(st->sta_a);
-	initchunk(&st->sta_a);
-	bitmax = count_bits(st->sta_a);
-	bit = 0;
-	while (bit < bitmax)
-	{
-		radix_pass(st, bit, size);
-		bit++;
-	}
+	if (st->sta_b == NULL)
+		return ;
+	pos = find_max(st->sta_b);
+	size = ft_lstsize(st->sta_b);
+	if (pos <= size / 2)
+		while (pos-- > 0)
+			rotate_b(st);
+	else
+		while (pos++ < size)
+			reverse_rotate_b(st);
 }
 
-//// turksort
 void	turksort(t_stock *st)
 {
-	initchunk(st->sta_a);
-	push_b(st);
-	push_b(st);
-	while (is_done(st) == 0)
+	t_move m;
+
+	while (st->sta_a != NULL && is_done(st) == 0)
 	{
-		if (is_rsort(st->sta_a) == 0)
-		
-		if (is_sort(st->sta_a) == 0)
+		m = find_cheapest(st);
+		doublemove(st, &m);
+		while (m.a > 0 && m.a--)
+			rotate_a(st);
+		while (m.a < 0 && m.a++)
+			reverse_rotate_a(st);
+		while (m.b > 0 && m.b--)
+			rotate_b(st);
+		while (m.b < 0 && m.b++)
+			reverse_rotate_b(st);
+		push_b(st);
 	}
+	max_to_top_b(st);
+	while (st->sta_b != NULL)
+		push_a(st);
 }

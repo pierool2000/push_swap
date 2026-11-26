@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 17:30:43 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/25 10:30:51 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/26 20:17:06 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,6 +31,13 @@ typedef struct s_op
 	char	*op;
 	int		nbr;
 }	t_op;
+
+typedef struct s_move
+{
+	int	a;
+	int	b;
+	int	cost;
+}	t_move;
 
 typedef struct s_stock
 {
@@ -107,7 +114,8 @@ void			chunksort(t_stock *st);
 int				chunk_size(int n);
 int				in_chunk(int rank, int c, int size);
 /* complex sort radix */
-void			radixsort(t_stock *st);
+void			turksort(t_stock *st);
+t_move			best_move(int pos_a, int size_a, int pos_b, int size_b);
 
 /* tools_sort */
 int				is_sort(t_stack *sta);

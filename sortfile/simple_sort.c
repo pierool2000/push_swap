@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   simple_sort.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 16:45:55 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/24 14:11:05 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/26 20:25:05 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ void	insertionsort(t_stock *st)
 		if (st->sta_a != NULL)
 			pos = find_nbr_pos(st->sta_b, st->sta_a->nbr);
 		else
-			pos = find_nbr_pos(st->sta_b, -2147483647 - 1);
+			pos = find_max(st->sta_b);
 		if (pos <= size / 2)
 			while (pos-- > 0)
 				rotate_b(st);
