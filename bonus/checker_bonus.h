@@ -6,7 +6,7 @@
 /*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 09:35:13 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/26 10:55:50 by fpochon          ###   ########lyon.fr   */
+/*   Updated: 2026/11/26 11:27:56 by fpochon          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,6 +37,7 @@ void	op_rrot(t_node **s);
 int		exec_double_op(char *line, t_node **a, t_node **b);
 int		exec_instruction(char *line, t_node **a, t_node **b);
 
+char	*append_char(char *str, char c, int len);
 int		strict_atoi(const char *s, int *out);
 int		add_back_unique(t_node **a, int val);
 void	free_split(char **tab);

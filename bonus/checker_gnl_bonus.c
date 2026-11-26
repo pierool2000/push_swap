@@ -6,13 +6,13 @@
 /*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 09:35:45 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/26 09:51:23 by fpochon          ###   ########lyon.fr   */
+/*   Updated: 2026/11/26 11:27:39 by fpochon          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "checker_bonus.h"
 
-static char	*append_char(char *str, char c, int len)
+char	*append_char(char *str, char c, int len)
 {
 	char	*new_str;
 	int		i;
