@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   checker_bonus.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 10:53:05 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/26 11:08:27 by fpochon          ###   ########lyon.fr   */
+/*   Updated: 2026/11/27 14:42:50 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <checker_bonus.h>
+#include "checker_bonus.h"
 
 void	free_stack(t_node **stack)
 {

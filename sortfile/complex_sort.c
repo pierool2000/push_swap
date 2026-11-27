@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   complex_sort.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 17:30:30 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/26 20:18:47 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/27 13:42:40 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,7 +72,7 @@ static void	max_to_top_b(t_stock *st)
 
 void	turksort(t_stock *st)
 {
-	t_move m;
+	t_move	m;
 
 	while (st->sta_a != NULL && is_done(st) == 0)
 	{

@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   checker_parse_bonus.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 10:33:28 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/26 10:52:49 by fpochon          ###   ########lyon.fr   */
+/*   Updated: 2026/11/27 13:44:50 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "checker_bonus.h"
 
-int		strict_atoi(const char *s, int *out)
+int	strict_atoi(const char *s, int *out)
 {
 	long	res;
 	int		sign;

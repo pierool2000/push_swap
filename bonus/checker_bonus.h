@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   checker_bonus.h                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 09:35:13 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/26 11:27:56 by fpochon          ###   ########lyon.fr   */
+/*   Updated: 2026/11/27 13:44:04 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,8 +24,8 @@ typedef struct s_node
 	struct s_node	*next;
 }	t_node;
 
-int 	parse_args(int argc, char **argv, t_node **a);
-void 	free_stack(t_node **stack);
+int		parse_args(int argc, char **argv, t_node **a);
+void	free_stack(t_node **stack);
 int		is_sorted(t_node *a);
 
 char	*read_line(int fd);
