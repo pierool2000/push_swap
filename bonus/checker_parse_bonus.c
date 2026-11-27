@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   checker_parse_bonus.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 10:33:28 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/27 15:57:06 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/27 18:11:44 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,9 +19,10 @@ int	strict_atoi(const char *s, int *out)
 
 	res = 0;
 	sign = 1;
-	if (*s == '-')
+	if (*s == '-' || *s == '+')
 	{
-		sign = -1;
+		if (*s == '-')
+			sign = -1;
 		s++;
 	}
 	if (!*s)

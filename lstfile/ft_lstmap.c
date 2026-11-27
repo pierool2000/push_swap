@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstmap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 11:59:38 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/24 14:09:42 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/27 19:21:01 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,8 @@ t_stack	*ft_lstmap(t_stack *lst, int (*f)(int), void (*del)(int))
 		new_node = ft_lstnew(nbr);
 		if (new_node == NULL)
 		{
-			del(nbr);
+			if (del != NULL)
+				del(nbr);
 			ft_lstclear(&new_lst, del);
 			return (NULL);
 		}
