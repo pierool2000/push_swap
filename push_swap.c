@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 18:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/26 20:47:45 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/27 13:07:11 by fpochon          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,13 +43,13 @@ int	initstructops(t_stock *st)
 		st->ops[i].nbr = 0;
 		i++;
 	}
-	st->print = 1;
+	st->print = 0;
 	return (1);
 }
 
 int	is_arg(char *arg, t_stock *st)
 {
-	if (ft_strncmp(arg, "--bench", 8) == 0 && st->print == 1)
+	if (ft_strncmp(arg, "--bench", 8) == 0 && st->print == 0)
 	{
 		st->print = 1;
 		return (1);
