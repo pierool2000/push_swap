@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 18:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/27 15:04:47 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/27 15:55:20 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -96,26 +96,6 @@ void	run_sort(t_stock *st)
 	}
 }
 
-//static void	print_stack_fd(t_stack *lst, int fd)
-//{
-//	if (lst == NULL)
-//	{
-//		ft_putstr_fd("(vide)", fd);
-//		return ;
-//	}
-//	while (lst != NULL)
-//	{
-//		ft_putnbr_fd(lst->nbr, fd);
-//		ft_putchar_fd('[', fd);
-//		ft_putnbr_fd(lst->index, fd);
-//		ft_putchar_fd(']', fd);
-//		if (lst->next != NULL)
-//			ft_putstr_fd(" -> ", fd);
-//		lst = lst->next;
-//	}
-//	ft_putchar_fd('\n', fd);
-//}
-
 int	main(int ac, char **av)
 {
 	t_stock	st;
@@ -139,7 +119,6 @@ int	main(int ac, char **av)
 	if (!parse_numbers(ac, av, i, &st))
 		return (free_all(&st), display_error("Error\n"), 1);
 	run_sort(&st);
-	//print_stack_fd(st.sta_a, 2);
 	print_bench(&st);
 	free_all(&st);
 	return (0);

@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 10:33:28 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/27 13:44:50 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/27 15:57:06 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ int	strict_atoi(const char *s, int *out)
 
 	res = 0;
 	sign = 1;
-	if (*s == '-' || *s == '+')
+	if (*s == '-')
 	{
 		sign = -1;
 		s++;

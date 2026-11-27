@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 10:41:55 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/24 14:09:26 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/27 16:00:29 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,7 @@ t_stack	*ft_lstgetlast(t_stack **lst)
 
 	if (lst == NULL || *lst == NULL)
 		return (NULL);
+	prev = NULL;
 	current = *lst;
 	while (current->next != NULL)
 	{
