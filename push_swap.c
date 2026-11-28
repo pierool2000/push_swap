@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 18:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/27 15:55:20 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/28 20:52:11 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -76,7 +76,7 @@ void	run_sort(t_stock *st)
 	{
 		st->strategy_label = "Simple / O(n^2)";
 		if (st->dis > 0.0f)
-			insertionsort(st);
+			turksort(st);;
 	}
 	else if (ft_strncmp(st->type, "medium", 7) == 0)
 	{
