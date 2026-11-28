@@ -13,7 +13,7 @@ SRCS		=	push_swap.c						\
 				parsingfile/ft_utils.c			\
 				sortfile/sort_init.c			\
 				sortfile/sort_tools.c			\
-				sortfile/simple_sort_tools.c	\
+				sortfile/sort_move.c			\
 				sortfile/simple_sort.c			\
 				sortfile/medium_sort.c			\
 				sortfile/medium_sort_tools.c	\
@@ -33,7 +33,7 @@ SRCS		=	push_swap.c						\
 				lstfile/ft_lstmap.c				\
 				lstfile/ft_lstgetone.c			\
 				lstfile/ft_lstgetlast.c			\
-				lstfile/ft_lstgetfront.c
+				lstfile/ft_lstgetfront.c		\
 
 BONUS_SRCS	=	bonus/checker_bonus.c			\
 				bonus/checker_parse_bonus.c		\
