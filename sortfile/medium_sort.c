@@ -6,7 +6,7 @@
 /*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:30:37 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/28 23:20:10 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/29 11:45:29 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ static void	move_pile_b(t_stock *st)
 		push_a(st);
 }
 
-static void	move_pile_a(t_stock *st, int *pos)
+static void	move_pile_a(t_stock *st, long *pos)
 {
 	int	size;
 
@@ -47,7 +47,7 @@ static void	move_pile_a(t_stock *st, int *pos)
 		push_b(st);
 }
 
-static int	find_in_chunk(t_stock *st, int c, int size, int *pos)
+static int	find_in_chunk(t_stock *st, size_t c, size_t size, long *pos)
 {
 	t_stack	*current;
 
@@ -66,10 +66,10 @@ static int	find_in_chunk(t_stock *st, int c, int size, int *pos)
 
 void	chunksort(t_stock *st)
 {
-	int		c;
-	int		size;
-	int		n_chunk;
-	int		pos;
+	size_t	c;
+	size_t	size;
+	size_t	n_chunk;
+	long	pos;
 
 	c = 0;
 	initchunk(&st->sta_a);

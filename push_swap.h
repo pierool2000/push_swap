@@ -6,7 +6,7 @@
 /*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 17:30:43 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/28 23:45:35 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/29 11:44:04 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,8 +21,8 @@
 
 typedef struct s_stack
 {
-	int				nbr;
-	int				index;
+	int		nbr;
+	size_t	index;
 	struct s_stack	*next;
 }	t_stack;
 
@@ -119,7 +119,7 @@ int				chunk_size(int n);
 int				is_sort(t_stack *sta);
 int				is_rsort(t_stack *sta);
 int				is_done(t_stock *st);
-int				find_nbr_pos(t_stack *sta, int x);
+int				find_index_pos(t_stack *sta, size_t x);
 int				find_max(t_stack *sta);
 void			initchunk(t_stack **sta);
 void			move(t_stock *st, t_move *m);

@@ -6,7 +6,7 @@
 /*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:54:46 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/26 13:42:27 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/29 11:42:24 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ int	is_sort(t_stack *sta)
 		return (0);
 	while (sta->next != NULL)
 	{
-		if (sta->nbr > sta->next->nbr)
+		if (sta->index > sta->next->index)
 			return (0);
 		sta = sta->next;
 	}
@@ -32,7 +32,7 @@ int	is_rsort(t_stack *sta)
 		return (0);
 	while (sta->next != NULL)
 	{
-		if (sta->nbr < sta->next->nbr)
+		if (sta->index < sta->next->index)
 			return (0);
 		sta = sta->next;
 	}
@@ -47,25 +47,25 @@ int	is_done(t_stock *st)
 		return (0);
 	if (st->sta_a == NULL)
 		return (1);
-	return (is_sort(st->sta_a) && st->sta_b->nbr < st->sta_a->nbr);
+	return (is_sort(st->sta_a) && st->sta_b->index < st->sta_a->index);
 }
 
 int	find_max(t_stack *sta)
 {
+	size_t	max;
 	int		pos;
-	int		max;
 	int		pos_max;
 
 	if (sta == NULL)
 		return (0);
 	pos = 0;
-	pos_max = pos;
-	max = sta->nbr;
+	pos_max = 0;
+	max = sta->index;
 	while (sta != NULL)
 	{
-		if (sta->nbr > max)
+		if (sta->index > max)
 		{
-			max = sta->nbr;
+			max = sta->index;
 			pos_max = pos;
 		}
 		sta = sta->next;
@@ -74,21 +74,22 @@ int	find_max(t_stack *sta)
 	return (pos_max);
 }
 
-int	find_nbr_pos(t_stack *sta, int x)
+int	find_index_pos(t_stack *sta, size_t x)
 {
-	t_stack	*current;
+	t_stack *current;
+	size_t	max;
 	int		pos;
-	int		max;
 	int		pos_max;
 
 	current = sta;
 	pos = 0;
 	pos_max = -1;
+	max = -1;
 	while (current != NULL)
 	{
-		if (current->nbr < x && (pos_max == -1 || current->nbr > max))
+		if (current->index < x && current->index > max)
 		{
-			max = current->nbr;
+			max = current->index;
 			pos_max = pos;
 		}
 		pos++;

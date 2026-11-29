@@ -6,7 +6,7 @@
 /*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 16:45:55 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/28 23:45:05 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/29 11:43:46 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,8 @@ static t_move	find_cheapest(t_stock *st)
 	pos = 0;
 	while (cur != NULL)
 	{
-		m = best_move(pos, size[0], find_nbr_pos(st->sta_b, cur->nbr), size[1]);
+		m = best_move(pos, size[0], find_index_pos(st->sta_b, cur->index),
+				size[1]);
 		if (m.cost < best.cost)
 			best = m;
 		pos++;
@@ -43,6 +44,7 @@ void	turksort(t_stock *st)
 {
 	t_move	m;
 
+	initchunk(&st->sta_a);
 	while (is_done(st) == 0)
 	{
 		m = find_cheapest(st);
