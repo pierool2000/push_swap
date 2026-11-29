@@ -6,7 +6,7 @@
 /*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:36:04 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/28 20:52:28 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/29 14:51:15 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,7 +56,7 @@ void	run_adaptive(t_stock *st)
 	else
 	{
 		st->strategy_label = "Adaptive / O(n log n)";
-		turksort(st);
+		radix(st);
 	}
 }
 

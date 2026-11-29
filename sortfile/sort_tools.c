@@ -6,7 +6,7 @@
 /*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:54:46 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/29 11:42:24 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/29 12:39:15 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,11 +50,11 @@ int	is_done(t_stock *st)
 	return (is_sort(st->sta_a) && st->sta_b->index < st->sta_a->index);
 }
 
-int	find_max(t_stack *sta)
+long	find_max(t_stack *sta)
 {
 	size_t	max;
-	int		pos;
-	int		pos_max;
+	long	pos;
+	long	pos_max;
 
 	if (sta == NULL)
 		return (0);
@@ -74,12 +74,12 @@ int	find_max(t_stack *sta)
 	return (pos_max);
 }
 
-int	find_index_pos(t_stack *sta, size_t x)
+long	find_index_pos(t_stack *sta, size_t x)
 {
 	t_stack *current;
-	size_t	max;
-	int		pos;
-	int		pos_max;
+	ssize_t	max;
+	long	pos;
+	long	pos_max;
 
 	current = sta;
 	pos = 0;
@@ -87,7 +87,7 @@ int	find_index_pos(t_stack *sta, size_t x)
 	max = -1;
 	while (current != NULL)
 	{
-		if (current->index < x && current->index > max)
+		if (current->index < x && (ssize_t)current->index > max)
 		{
 			max = current->index;
 			pos_max = pos;

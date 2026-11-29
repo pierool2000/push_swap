@@ -6,7 +6,7 @@
 /*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 18:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/28 20:52:11 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/29 14:51:09 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -88,7 +88,7 @@ void	run_sort(t_stock *st)
 	{
 		st->strategy_label = "Complex / O(n log n)";
 		if (st->dis > 0.0f)
-			turksort(st);
+			radix(st);
 	}
 	else
 	{

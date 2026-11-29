@@ -13,14 +13,14 @@
 #include "../push_swap.h"
 #include "../libft/libft.h"
 
-static int	abs_v(int x)
+static int	abs_v(long x)
 {
 	if (x < 0)
 		return (-x);
 	return (x);
 }
 
-static int	move_cost(int a, int b)
+static int	move_cost(long a, long b)
 {
 	if ((a >= 0 && b >= 0) || (a <= 0 && b <= 0))
 	{
@@ -31,7 +31,7 @@ static int	move_cost(int a, int b)
 	return (abs_v(a) + abs_v(b));
 }
 
-static void	try_move(t_move *best, int a, int b)
+static void	try_move(t_move *best, long a, long b)
 {
 	int	c;
 
@@ -44,11 +44,11 @@ static void	try_move(t_move *best, int a, int b)
 	}
 }
 
-t_move	best_move(int pos_a, int size_a, int pos_b, int size_b)
+t_move	best_move(long pos_a, long size_a, long pos_b, long size_b)
 {
 	t_move	m;
-	int		down_a;
-	int		down_b;
+	long	down_a;
+	long	down_b;
 
 	down_a = 0;
 	if (pos_a > 0)

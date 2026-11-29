@@ -6,14 +6,14 @@
 /*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 16:45:55 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/29 11:43:46 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/29 13:47:16 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 #include "../libft/libft.h"
 
-static t_move	find_cheapest(t_stock *st)
+static t_move	find_cheapest_turk(t_stock *st)
 {
 	t_stack	*cur;
 	t_move	best;
@@ -47,7 +47,7 @@ void	turksort(t_stock *st)
 	initchunk(&st->sta_a);
 	while (is_done(st) == 0)
 	{
-		m = find_cheapest(st);
+		m = find_cheapest_turk(st);
 		move(st, &m);
 	}
 	while (st->sta_b != NULL)

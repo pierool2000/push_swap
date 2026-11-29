@@ -6,7 +6,7 @@
 /*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 17:30:43 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/29 11:44:04 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/29 14:51:00 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -113,16 +113,16 @@ void			turksort(t_stock *st);
 void			chunksort(t_stock *st);
 int				chunk_size(int n);
 /* complex sort radix */
-
+void			radixsort(t_stock *st);
 
 /* tools_sort */
 int				is_sort(t_stack *sta);
 int				is_rsort(t_stack *sta);
 int				is_done(t_stock *st);
-int				find_index_pos(t_stack *sta, size_t x);
-int				find_max(t_stack *sta);
+long			find_index_pos(t_stack *sta, size_t x);
+long			find_max(t_stack *sta);
 void			initchunk(t_stack **sta);
 void			move(t_stock *st, t_move *m);
-t_move			best_move(int pos_a, int size_a, int pos_b, int size_b);
+t_move			best_move(long pos_a, long size_a, long pos_b, long size_b);
 
 #endif
