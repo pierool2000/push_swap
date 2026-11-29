@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   medium_sort_tools.c                                :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 11:11:48 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/25 10:44:39 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/28 22:06:26 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,9 +31,4 @@ int	chunk_size(int n)
 	if (k == 0)
 		return (1);
 	return (n / k + 1);
-}
-
-int	in_chunk(int rank, int c, int size)
-{
-	return (rank / size == c);
 }

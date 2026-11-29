@@ -6,64 +6,12 @@
 /*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 16:45:55 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/28 22:01:06 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/28 23:45:05 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 #include "../libft/libft.h"
-
-static int	abs_v(int x)
-{
-	if (x < 0)
-		return (-x);
-	return (x);
-}
-
-static int	move_cost(int a, int b)
-{
-	if ((a >= 0 && b >= 0) || (a <= 0 && b <= 0))
-	{
-		if (abs_v(a) > abs_v(b))
-			return (abs_v(a));
-		return (abs_v(b));
-	}
-	return (abs_v(a) + abs_v(b));
-}
-
-static void	try_move(t_move *best, int a, int b)
-{
-	int	c;
-
-	c = move_cost(a, b);
-	if (c < best->cost)
-	{
-		best->a = a;
-		best->b = b;
-		best->cost = c;
-	}
-}
-
-static t_move	best_move(int pos_a, int size_a, int pos_b, int size_b)
-{
-	t_move	m;
-	int		down_a;
-	int		down_b;
-
-	down_a = 0;
-	if (pos_a > 0)
-		down_a = pos_a - size_a;
-	down_b = 0;
-	if (pos_b > 0)
-		down_b = pos_b - size_b;
-	m.a = pos_a;
-	m.b = pos_b;
-	m.cost = move_cost(pos_a, pos_b);
-	try_move(&m, down_a, down_b);
-	try_move(&m, pos_a, down_b);
-	try_move(&m, down_a, pos_b);
-	return (m);
-}
 
 static t_move	find_cheapest(t_stock *st)
 {

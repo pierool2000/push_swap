@@ -3,32 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   medium_sort.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:30:37 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/24 14:11:58 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/28 23:20:10 by aviscogl         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 #include "../libft/libft.h"
 
-static int	find_in_chunk(t_stock *st, int c, int size, int *pos)
-{
-	t_stack	*current;
 
-	current = st->sta_a;
-	*pos = 0;
-	while (current != NULL)
-	{
-		if (current->index / size == c)
-			return (0);
-		(*pos)++;
-		current = current->next;
-	}
-	*pos = 0;
-	return (-1);
-}
 
 static void	move_pile_b(t_stock *st)
 {
@@ -60,6 +45,23 @@ static void	move_pile_a(t_stock *st, int *pos)
 			reverse_rotate_a(st);
 	if (st->sta_a != NULL)
 		push_b(st);
+}
+
+static int	find_in_chunk(t_stock *st, int c, int size, int *pos)
+{
+	t_stack	*current;
+
+	current = st->sta_a;
+	*pos = 0;
+	while (current != NULL)
+	{
+		if (current->index / size == c)
+			return (0);
+		(*pos)++;
+		current = current->next;
+	}
+	*pos = 0;
+	return (-1);
 }
 
 void	chunksort(t_stock *st)
