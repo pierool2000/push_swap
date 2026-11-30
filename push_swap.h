@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: fpochon <fpochon@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 17:30:43 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/30 13:10:43 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 13:12:56 by fpochon          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,10 @@
 
 # include <unistd.h>
 # include <stdlib.h>
-# include <limits.h>
 # include "libft/libft.h"
+
+# define INT_MIN -2147483648
+# define INT_MAX 2147483647
 
 typedef struct s_stack
 {
