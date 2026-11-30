@@ -11,7 +11,6 @@
 /* ************************************************************************** */
 
 #include "../push_swap.h"
-#include "../libft/libft.h"
 
 unsigned int	ft_lstsize(t_stack *lst)
 {

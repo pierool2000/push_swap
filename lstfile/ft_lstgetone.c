@@ -6,12 +6,11 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 10:20:25 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/27 16:01:10 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 13:06:46 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
-#include "../libft/libft.h"
 
 t_stack	*ft_lstgetone(t_stack **lst, int nbr)
 {

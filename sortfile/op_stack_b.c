@@ -6,12 +6,11 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 15:18:11 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/27 11:07:29 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 13:08:21 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
-#include "../libft/libft.h"
 
 void	swap_b(t_stock *st)
 {

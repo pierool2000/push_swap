@@ -6,12 +6,11 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 17:30:30 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/30 12:56:10 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 13:01:26 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
-#include "../libft/libft.h"
 
 int	count_bits(t_stack *sta)
 {

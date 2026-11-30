@@ -6,11 +6,10 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:36:04 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/30 12:54:26 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 13:02:57 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft/libft.h"
 #include "push_swap.h"
 
 float	compute_disorder(t_stack *a)

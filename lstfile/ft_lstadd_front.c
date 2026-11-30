@@ -11,7 +11,6 @@
 /* ************************************************************************** */
 
 #include "../push_swap.h"
-#include "../libft/libft.h"
 
 void	ft_lstadd_front(t_stack **lst, t_stack *new)
 {

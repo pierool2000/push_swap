@@ -6,12 +6,11 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:30:37 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/30 10:24:31 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 13:01:36 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
-#include "../libft/libft.h"
 
 static t_move	scan_chunk(t_stock *st, size_t c, size_t size)
 {

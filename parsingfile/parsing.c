@@ -6,11 +6,10 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:52:13 by fpochon           #+#    #+#             */
-/*   Updated: 2026/11/24 14:14:05 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 13:02:49 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft/libft.h"
 #include "push_swap.h"
 
 void	free_all(t_stock *st)

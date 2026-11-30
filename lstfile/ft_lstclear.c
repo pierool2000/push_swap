@@ -6,12 +6,11 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 10:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/18 14:04:46 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 13:06:27 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
-#include "../libft/libft.h"
 
 void	ft_lstclear(t_stack **lst, void (*del)(int))
 {
