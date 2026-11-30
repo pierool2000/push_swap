@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 18:36:52 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/30 10:19:28 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 12:54:12 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -88,7 +88,7 @@ void	run_sort(t_stock *st)
 	{
 		st->strategy_label = "Complex / O(n log n)";
 		if (st->dis > 0.0f)
-			radix(st);
+			radixsort(st);
 	}
 	else
 	{

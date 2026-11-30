@@ -6,7 +6,7 @@
 /*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 17:30:30 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/30 09:57:54 by pclary           ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 12:56:10 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,8 @@
 
 int	count_bits(t_stack *sta)
 {
-	int	bits;
-	int	max;
+	size_t	bits;
+	size_t	max;
 
 	if (sta == NULL)
 		return (0);
@@ -33,9 +33,9 @@ int	count_bits(t_stack *sta)
 	return (bits);
 }
 
-void	radix_pass(t_stock *st, int bit, int size)
+void	radix_pass(t_stock *st, size_t bit, size_t size)
 {
-	int	i;
+	size_t	i;
 
 	i = 0;
 	while (i++ < size)
@@ -51,9 +51,9 @@ void	radix_pass(t_stock *st, int bit, int size)
 
 void	radixsort(t_stock *st)
 {
-	int	bitmax;
-	int	bit;
-	int	size;
+	size_t	bitmax;
+	size_t	bit;
+	size_t	size;
 
 	size = ft_lstsize(st->sta_a);
 	initchunk(&st->sta_a);
