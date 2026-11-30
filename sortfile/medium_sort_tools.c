@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   medium_sort_tools.c                                :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 11:11:48 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/28 22:06:26 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 10:24:19 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 

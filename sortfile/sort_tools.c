@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   sort_tools.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aviscogl <aviscogl@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: pclary <pclary@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:54:46 by pclary            #+#    #+#             */
-/*   Updated: 2026/11/29 12:39:15 by aviscogl         ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 10:19:09 by pclary           ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -76,7 +76,7 @@ long	find_max(t_stack *sta)
 
 long	find_index_pos(t_stack *sta, size_t x)
 {
-	t_stack *current;
+	t_stack	*current;
 	ssize_t	max;
 	long	pos;
 	long	pos_max;
